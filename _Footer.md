@@ -20,7 +20,7 @@ transient
 volatile 
 synchronized 
 native 
-strictfp
+strictfp 로 정한다.
 
 클래스는 상수, 멤버 변수, 생성자, 메서드 순으로 작성한다.
 
