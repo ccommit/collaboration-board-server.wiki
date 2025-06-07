@@ -3,46 +3,23 @@
 
 ##  2. 이름 (Naming)
 식별자에는 영문/숫자/언더스코어만 허용한다.
+패키지 이름은 소문자로 구성한다. ex) com.apple.quick_time.v2
 
-대문자로 표기할 약어 명시한다.
+클래스/인터페이스 이름에 대문자 카멜표기법 적용한다.  ex) class ImageSprite
 
-패키지 이름은 소문자로 구성한다.
+인터페이스 이름에 명사/형용사 사용한다. ex) interface Runnable;
 
-클래스/인터페이스 이름에 대문자 카멜표기법 적용한다.
-
-클래스 이름에 명사를 사용한다.
-
-인터페이스 이름에 명사/형용사 사용한다.
-
-##  3. 선언
-소스파일당 1개의 탑레벨 클래스를 담는다.
-
-제한자의 선언 순서
-public 
-protected 
-private 
-abstract 
-static 
-final 
-transient 
-volatile 
-synchronized 
-native 
-strictfp 로 정한다.
-
-클래스는 상수, 멤버 변수, 생성자, 메서드 순으로 작성한다.
-
-##  4. 중괄호
+##  3. 중괄호
 중괄호 선언은 K&R 스타일(Kernighan and Ritchie style)을 따른다.
 
 닫는 중괄호와 같은 줄에 else, catch, finally, while을 선언한다.
 
-##  5. 빈줄
+##  4. 빈줄
 package 선언 후 빈 줄을 삽입한다.
 
 메서드의 선언이 끝난 후 다음 메서드 선언이 시작되기 전에 빈줄을 삽입한다.
 
-##  6. 공백
+##  5. 공백
 대괄호 뒤에 공백을 삽입한다.
 
 중괄호 시작 전과 종료 후에 공백을 삽입한다.
